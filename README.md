@@ -1,15 +1,12 @@
 # Smart-Sports-AutoLocate
-通过爱思助手的虚拟定位，实现全自动校园跑。
 
 <div align="center">
 
-**🏃 基于虚拟定位的自动化轨迹模拟工具**
+**🏃 基于爱思助手虚拟定位的自动化运动轨迹模拟工具**
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
-
-*一个用于学习自动化技术的实践项目*
 
 </div>
 
