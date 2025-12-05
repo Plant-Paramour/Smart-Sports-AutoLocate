@@ -1,0 +1,8 @@
+{
+    "step_interval": 1.0,
+    "loop_count": 10,
+    "point_to_button_delay": 0.7,
+    "button_to_enter_delay": 2.0,
+    "jitter_range": 3,
+    "midpoint_probability": 0.2
+}
