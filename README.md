@@ -130,6 +130,7 @@ python route_player.py
 | `button_to_enter_delay` | 点按钮到按 Enter 的延迟 | 1.7-2.5 秒 |
 | `jitter_range` | 每次点击的随机偏移量 | 2-5 像素 |
 | `midpoint_probability` | 在两点间插入中点的概率 | 0.1-0.2 (10%-20%) |
+
 推荐自己多改几次 `point_to_button_delay` 和 `button_to_enter_delay` 的数值，以确定最优。
 
 ### 第三步：执行轨迹
